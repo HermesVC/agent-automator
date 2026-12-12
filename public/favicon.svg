@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a2230"/>
+      <stop offset="1" stop-color="#0f1216"/>
+</linearGradient>
+    <linearGradient id="gear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7aabff"/>
+      <stop offset="1" stop-color="#3d7bf0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#2a3441"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#2ecc71" stroke-width="2.5"
+          stroke-dasharray="9 7" stroke-linecap="round" opacity="0.8"
+          transform="rotate(-90 32 32)"/>
+  <g fill="url(#gear)">
+    <circle cx="32" cy="32" r="13"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(45 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(90 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(135 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(180 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(225 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(270 32 32)"/>
+    <rect x="28.5" y="9" width="7" height="11" rx="2.5" transform="rotate(315 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="5.5" fill="#0f1216"/>
+</svg>
