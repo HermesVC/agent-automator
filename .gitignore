@@ -1,0 +1,11 @@
+node_modules/
+data/
+tmp/
+*.log
+npm-debug.log*
+.DS_Store
+
+# Особисті робочі сценарії (містять внутрішні дані) — лишаються локально, поза репо
+scenarios/todo-jql.txt
+scenarios/todo-pickup.md
+scenarios/jira-monitor.md

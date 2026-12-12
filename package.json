@@ -1,0 +1,18 @@
+{
+  "name": "agent-automator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Автоматизація агентних циклів: плановий запуск агентів (pi agent), звіти, детальні логи, пам'ять стану. Поширюваність даних — 3 місяці.",
+  "scripts": {
+    "start": "node server.js",
+    "prune": "node scripts/prune.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

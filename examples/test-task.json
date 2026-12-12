@@ -1,0 +1,10 @@
+{
+  "name": "Shell smoke test",
+  "provider": "shell",
+  "prompt": "Відповідай одним словом: Понятно",
+  "workdirs": ["C:\\path\\to\\your\\workdir"],
+  "intervalMs": 3600000,
+  "timeoutSec": 120,
+  "shellCommand": "powershell -NoProfile -Command \"[Console]::OutputEncoding=[Text.Encoding]::UTF8; Write-Output $env:AUTOMATOR_PROMPT; Write-Output '<<<MEMORY>>>last_check=2026-10-01T20:00Z; seen=shell-test<<<END_MEMORY>>>'\"",
+  "enabled": false
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Automator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">⚙️ Agent Automator</div>
+    <div class="hdr-right">
+      <span id="server-status" class="dot" title="Стан з'єднання з сервером"></span>
+      <span id="clock" class="muted"></span>
+      <button id="btn-notify" class="btn" title="Браузерні сповіщення: питання, завершення прогонів, підтвердження">🔔 сповіщення</button>
+      <button id="btn-new-task" class="btn primary">+ Завдання</button>
+      <button id="btn-settings" class="btn">⚙ Налаштування</button>
+    </div>
+  </header>
+  <div id="questions" class="questions"></div>
+  <main id="main"></main>
+  <div id="toast" class="toast"></div>
+  <div id="modal-root"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
